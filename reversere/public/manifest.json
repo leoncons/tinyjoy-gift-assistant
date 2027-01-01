@@ -1,0 +1,17 @@
+{
+  "name": "ReverseRE",
+  "short_name": "ReverseRE",
+  "description": "Turn available cash into a maximum U.S. purchase price and find rentals that cover their own mortgage.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#081427",
+  "theme_color": "#081427",
+  "categories": ["finance"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

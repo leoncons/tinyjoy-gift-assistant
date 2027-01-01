@@ -1,0 +1,2 @@
+# Keep the ReverseRE app out of the plugin zip that the WordPress updater installs.
+/reversere export-ignore
